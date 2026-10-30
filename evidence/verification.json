@@ -1,0 +1,21 @@
+{
+  "executed_at_utc": "2026-10-30T10:12:04.570298+00:00",
+  "python": "3.12.14",
+  "checks_passed": [
+    "2880 monthly rows",
+    "80 enterprises",
+    "unique enterprise/month",
+    "36 months each",
+    "finite positive consumption",
+    "Dashboard renders",
+    "Risk Analysis renders",
+    "Alerts renders",
+    "AI Chatbot renders",
+    "rule-based advisor emits data-derived response",
+    "district filter renders",
+    "empty combined filters show a message",
+    "filters reset successfully"
+  ],
+  "count": 13,
+  "scope": "Synthetic data integrity and Streamlit AppTest; not visual browser QA or model accuracy."
+}
